@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Predict.-Plan.-Prosper/static/css/main.f1063bfb.css",
+    "main.js": "/Predict.-Plan.-Prosper/static/js/main.bcfcd5a1.js",
+    "static/js/453.be1d9c83.chunk.js": "/Predict.-Plan.-Prosper/static/js/453.be1d9c83.chunk.js",
+    "index.html": "/Predict.-Plan.-Prosper/index.html",
+    "main.f1063bfb.css.map": "/Predict.-Plan.-Prosper/static/css/main.f1063bfb.css.map",
+    "main.bcfcd5a1.js.map": "/Predict.-Plan.-Prosper/static/js/main.bcfcd5a1.js.map",
+    "453.be1d9c83.chunk.js.map": "/Predict.-Plan.-Prosper/static/js/453.be1d9c83.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f1063bfb.css",
+    "static/js/main.bcfcd5a1.js"
+  ]
+}
